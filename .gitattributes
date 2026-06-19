@@ -1,0 +1,17 @@
+# Normalize line endings to LF in the repository for all text files, regardless of
+# the contributor's OS. Keeps diffs clean and the packed README from shipping CRLF.
+* text=auto eol=lf
+
+*.cs    text eol=lf
+*.csproj text eol=lf
+*.props text eol=lf
+*.targets text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.md    text eol=lf
+
+# Binary assets (none yet, but keep git from touching them if added).
+*.png   binary
+*.ico   binary
+*.snk   binary
+*.nupkg binary
